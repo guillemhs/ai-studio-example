@@ -1,0 +1,5 @@
+{
+  "name": "VoxPopuli AI",
+  "description": "A real-time voting platform powered by Gemini. Create AI-generated polls, vote instantly, and get intelligent insights on voting trends.",
+  "requestFramePermissions": []
+}
